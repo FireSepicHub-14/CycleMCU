@@ -1,0 +1,4 @@
+CycleMCU_*/*-backups/
+.history
+*.lck
+.DS_Store
